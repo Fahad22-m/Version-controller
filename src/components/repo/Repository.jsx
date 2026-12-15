@@ -2,7 +2,7 @@ import { useState, useEffect } from "react";
 import { useParams } from "react-router-dom";
 import axios from "axios";
 import Navbar from "../Navbar";
-import "./repository.css";
+import "./Repository.css";
 
 function Repository() {
   const { id } = useParams();
