@@ -20,7 +20,7 @@ function EditRepo() {
     const fetchRepository = async () => {
       try {
         const response = await axios.get(
-          `16.179.194.210:3000/repo/${id}`
+          `http://16.179.194.210:3000/repo/${id}`
         );
 
         setName(response.data.name);
@@ -45,7 +45,7 @@ function EditRepo() {
 
     try {
       await axios.put(
-        `16.179.194.210:3000/repo/update/${id}`,
+        `http://16.179.194.210:3000/repo/update/${id}`,
         {
           name: name.trim(),
           description: description,

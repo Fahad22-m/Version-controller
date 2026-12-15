@@ -22,7 +22,7 @@ function CreateRepo() {
       setLoading(true);
 
       const response = await axios.post(
-        "16.179.194.210:3000/repo/create",
+        "http://16.179.194.210:3000/repo/create",
         {
           owner: userId,
           name: name.trim(),
