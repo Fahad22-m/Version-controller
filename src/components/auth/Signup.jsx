@@ -19,7 +19,7 @@ const Signup = () => {
 
     try {
       setLoading(true);
-      const res = await axios.post("32.236.58.162:3000/signup", {
+      const res = await axios.post("3.27.32.252:3000/signup", {
         email: email,
         password: password,
         username: username,
