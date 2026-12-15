@@ -14,7 +14,7 @@ function Repository() {
     const fetchRepository = async () => {
       try {
         const response = await axios.get(
-          `http://16.179.194.210:3000/repo/${id}`
+          `13.54.12.4:3000/repo/${id}`
         );
 
         setRepository(response.data);

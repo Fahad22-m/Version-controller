@@ -20,7 +20,7 @@ const Dashboard = () => {
     const fetchRepositories = async () => {
       try {
         const response = await axios.get(
-          `http://16.179.194.210:3000/repo/user/${userId}`,
+          `13.54.12.4:3000/repo/user/${userId}`,
         );
 
         setRepositories(response.data.repositories);
@@ -31,7 +31,7 @@ const Dashboard = () => {
 
     const fetchSuggestedRepositories = async () => {
       try {
-        const response = await axios.get("http://16.179.194.210:3000/repo/all");
+        const response = await axios.get("13.54.12.4:3000/repo/all");
 
         setSuggestedRepositories(response.data);
       } catch (err) {
@@ -42,7 +42,7 @@ const Dashboard = () => {
     const fetchStarredRepos = async () => {
       try {
         const response = await axios.get(
-          `http://16.179.194.210:3000/repo/star/${userId}`,
+          `13.54.12.4:3000/repo/star/${userId}`,
         );
 
         setStarredRepos(response.data.map((repo) => repo._id));
@@ -75,12 +75,12 @@ const Dashboard = () => {
       let response;
 
       if (starredRepos.includes(repoId)) {
-        response = await axios.post("http://16.179.194.210:3000/repo/unstar", {
+        response = await axios.post("13.54.12.4:3000/repo/unstar", {
           userId,
           repoId,
         });
       } else {
-        response = await axios.post("http://16.179.194.210:3000/repo/star", {
+        response = await axios.post("13.54.12.4:3000/repo/star", {
           userId,
           repoId,
         });
@@ -102,7 +102,7 @@ const Dashboard = () => {
     }
 
     try {
-      await axios.delete(`http://16.179.194.210:3000/repo/delete/${repoId}`);
+      await axios.delete(`13.54.12.4:3000/repo/delete/${repoId}`);
 
       setRepositories((prev) => prev.filter((repo) => repo._id !== repoId));
 

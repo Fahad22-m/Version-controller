@@ -19,7 +19,7 @@ const Login = () => {
 
     try {
       setLoading(true);
-      const res = await axios.post("http://16.179.194.210:3000/login", {
+      const res = await axios.post("13.54.12.4:3000/login", {
         email: email,
         password: password,
       });
