@@ -1,0 +1,57 @@
+.create-repo-page {
+    background-color: #0d1117;
+    color: #f0f6fc;
+    min-height: 100vh;
+}
+
+.repo-muted {
+    color: #8b949e;
+    font-size: 14px;
+}
+
+.repo-input {
+    background-color: #0d1117;
+    border: 1px solid #30363d;
+    color: whitesmoke;
+    border-radius: 6px;
+}
+
+.repo-input::placeholder {
+    color: #8b949e;
+}
+
+.repo-input:focus {
+    background-color: #0d1117;
+    color: whitesmoke;
+    border-color: #58a6ff;
+    box-shadow: 0 0 0 2px rgba(88, 166, 255, 0.2);
+}
+
+.create-repo-page hr {
+    border-color: #30363d;
+    opacity: 1;
+}
+
+.create-repo-btn {
+    background-color: #238636;
+    color: white;
+    border: 1px solid #2ea043;
+    font-weight: 500;
+    border-radius: 6px;
+    padding: 8px 18px;
+}
+
+.create-repo-btn:hover {
+    background-color: #2ea043;
+    color: white;
+}
+
+.create-repo-btn:disabled {
+    background-color: #238636;
+    color: white;
+    opacity: 0.5;
+}
+
+.create-repo-page .form-check-input {
+    cursor: pointer;
+}

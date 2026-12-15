@@ -1,0 +1,163 @@
+.dashboard-page {
+  min-height: 100vh;
+  background-color: #0d1117;
+  color: #f0f6fc;
+  font-family: -apple-system, BlinkMacSystemFont,
+    "Segoe UI", Helvetica, Arial, sans-serif;
+}
+
+.dashboard-page > .row {
+  min-height: 100vh;
+}
+
+.dashboard-sidebar {
+  background-color: #0d1117;
+  border-right: 1px solid #30363d;
+}
+
+.dashboard-main {
+  background-color: #0d1117;
+  min-width: 0;
+}
+
+.dashboard-events {
+  background-color: #0d1117;
+  border-left: 1px solid #30363d;
+}
+
+.dashboard-heading {
+  color: #f0f6fc;
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 24px;
+}
+
+.repository-card {
+  background-color: #161b22;
+  border: 1px solid #30363d;
+  border-radius: 10px;
+  padding: 18px;
+  margin-bottom: 16px;
+  transition: border-color 0.2s ease;
+}
+
+.repository-card:hover {
+  border-color: #484f58;
+}
+
+.repository-name {
+  color: #58a6ff;
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 8px;
+  overflow-wrap: anywhere;
+}
+
+.repository-description {
+  color: #8b949e;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.6;
+  margin-bottom: 0;
+  overflow-wrap: anywhere;
+}
+
+.dashboard-page .dashboard-search {
+  width: 100%;
+  background-color: #0d1117;
+  color: #f0f6fc;
+  border: 1px solid #484f58;
+  border-radius: 6px;
+  padding: 12px 14px;
+  font-size: 15px;
+  transition: border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.dashboard-page .dashboard-search::placeholder {
+  color: #8b949e;
+  opacity: 1;
+}
+
+.dashboard-page .dashboard-search:focus {
+  background-color: #0d1117;
+  color: #f0f6fc;
+  border-color: #58a6ff;
+  box-shadow: 0 0 0 3px rgba(88, 166, 255, 0.2);
+  outline: none;
+}
+
+.event-card {
+  background-color: #161b22;
+  border: 1px solid #30363d;
+  border-radius: 10px;
+  padding: 18px;
+}
+
+.event-card li {
+  padding: 14px 0;
+  border-bottom: 1px solid #30363d;
+}
+
+.event-card li:first-child {
+  padding-top: 0;
+}
+
+.event-card li:last-child {
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+.event-card h5 {
+  color: #f0f6fc;
+  font-size: 15px;
+  font-weight: 500;
+  margin-bottom: 6px;
+}
+
+.event-card p {
+  color: #8b949e;
+  font-size: 13px;
+  margin-bottom: 0;
+}
+
+@media (max-width: 991.98px) {
+  .dashboard-events {
+    border-left: none;
+    border-top: 1px solid #30363d;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .dashboard-sidebar {
+    border-right: none;
+    border-bottom: 1px solid #30363d;
+  }
+
+  .dashboard-heading {
+    font-size: 18px;
+  }
+}
+.star-btn {
+    background: transparent;
+    border: none;
+    color: gold;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+.star-btn:disabled {
+    cursor: default;
+}
+.repository-link {
+    text-decoration: none;
+    color: inherit;
+}
+
+.repository-link:hover .repository-name {
+    color: #58a6ff;
+    text-decoration: underline;
+}
+.edit{
+  margin: 10px;
+}

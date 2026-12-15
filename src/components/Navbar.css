@@ -1,0 +1,38 @@
+.nav-back {
+    background-color: #0d1117;
+    border-bottom: 1px solid #30363d;
+    padding: 15px 25px;
+}
+
+.image {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+}
+
+.nav-back .container-fluid {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-profile {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.nav-profile a {
+    color: #f0f6fc;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.nav-profile p {
+    margin: 0;
+}
+
+.nav-profile a:hover {
+    color: #8b949e;
+}

@@ -1,0 +1,92 @@
+.profile-page-wrapper {
+    min-height: 100vh;
+    background-color: #0d1117;
+    color: whitesmoke;
+}
+
+/* Profile Navigation */
+
+.profile-nav {
+    background-color: #0d1117;
+    border-bottom: 1px solid #30363d;
+}
+
+.profile-nav .nav-link {
+    color: whitesmoke;
+    padding: 15px 10px;
+}
+
+.profile-nav .nav-link:hover {
+    color: white;
+    background-color: #161b22;
+}
+
+.profile-nav .nav-link.active {
+    border-bottom: 2px solid #f78166;
+}
+
+/* User Profile */
+
+.user-profile-section {
+    max-width: 300px;
+    padding: 20px 10px;
+}
+
+.profile-image {
+    width: 180px;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    background-color: grey;
+    border: 1px solid #30363d;
+}
+
+.user-name {
+    text-align: center;
+}
+
+.follow-btn {
+    background-color: #21262d;
+    border: 1px solid #30363d;
+    color: whitesmoke;
+    border-radius: 6px;
+}
+
+.follow-btn:hover {
+    background-color: #30363d;
+    color: white;
+}
+
+/* Repository Cards */
+
+.repo {
+    border: 1px solid #30363d;
+    border-radius: 8px;
+    padding: 20px;
+    height: 100%;
+}
+
+.repo-name {
+    cursor: pointer;
+    color: #58a6ff;
+    font-size: 20px;
+}
+
+.description {
+    color: #8b949e;
+    font-size: 15px;
+}
+.profile-nav {
+    width: 100%;
+    background-color: #0d1117;
+    border-bottom: 1px solid #30363d;
+}
+
+.profile-nav .nav {
+    display: flex;
+    align-items: center;
+    width: 100%;
+}
+
+.profile-nav .nav-item:last-child {
+    margin-left: auto;
+}
