@@ -14,7 +14,7 @@ function StarredRepos() {
 
       try {
         const response = await axios.get(
-          `http://3.27.32.252:3000/repo/star/${userId}`,
+          `https://freeware-realized-literally-solomon.trycloudflare.com/repo/star/${userId}`,
         );
 
         setStarredRepos(response.data);

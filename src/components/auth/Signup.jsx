@@ -19,7 +19,7 @@ const Signup = () => {
 
     try {
       setLoading(true);
-      const res = await axios.post("http://3.27.32.252:3000/signup", {
+      const res = await axios.post("https://freeware-realized-literally-solomon.trycloudflare.com/signup", {
         email: email,
         password: password,
         username: username,

@@ -20,7 +20,7 @@ function EditRepo() {
     const fetchRepository = async () => {
       try {
         const response = await axios.get(
-          `http://3.27.32.252:3000/repo/${id}`
+          `https://freeware-realized-literally-solomon.trycloudflare.com/repo/${id}`
         );
 
         setName(response.data.name);
@@ -45,7 +45,7 @@ function EditRepo() {
 
     try {
       await axios.put(
-        `http://3.27.32.252:3000/repo/update/${id}`,
+        `https://freeware-realized-literally-solomon.trycloudflare.com/repo/update/${id}`,
         {
           name: name.trim(),
           description: description,
