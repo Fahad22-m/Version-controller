@@ -14,7 +14,7 @@ function StarredRepos() {
 
       try {
         const response = await axios.get(
-          `http://127.0.0.1:3000/repo/star/${userId}`,
+          `16.179.194.210:3000/repo/star/${userId}`,
         );
 
         setStarredRepos(response.data);
